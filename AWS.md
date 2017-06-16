@@ -39,7 +39,7 @@
       * Chọn **run** (nếu cần thiết chọn Yes để xác nhận certificate)
 
     * Kết nối bằng ssh 
-      * Setting ssh config: 
+      * Tạo ssh config tại ```~/.ssh/config```
         ```
         Host Your_Host
         Hostname EC2_HOST
@@ -47,7 +47,7 @@
         User Your_Username
         IdentityFile FULL_PATH_TO_PRIVATE_KEY_FILE
         ```
-      *ssh: ```ssh  Your_Host```
+      * ssh: ```ssh  Your_Host```
 
 
 #### ECS
