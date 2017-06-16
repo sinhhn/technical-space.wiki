@@ -85,11 +85,11 @@
   * Programmatic interfaces
     Là các thư viện được viết bằng nhiều ngôn ngữ khác nhau, cung cấp API để làm việc vs RDS.
 
-| Resource   |      Description      |
-|------------|:---------------------:|
-| col 1 is   |  left-aligned.        |
-| col 2 is   |    centered           |
-| col 3 is   | right-aligned         |
+    | Resource         |      Description      |
+    |------------------|:---------------------:|
+    | AWS SDK          |Chứa Code, Libraries, tools, documentation và templates. [Download](https://aws.amazon.com/code/)      |
+    | Libraries        |    centered           |
+    | Amazon RDS API   | right-aligned         |
 
     
 #### DynamoDB
