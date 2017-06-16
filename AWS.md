@@ -57,7 +57,9 @@ Amazon RDS(Amazon Relational Database Service) là một cloud service của Ama
 
 * Các thành phần của RDS
   ** DB Instance
+
      Là một database environment trên cloud. Một DB instance có thể chứa nhiều database user tương tác với database instance đó qua cùng công cụ và ứng dụng. Mỗi một DB instance tương ứng chạy một DB Engine. Mỗi DB Engine lại có các chức năng mà engine đó hỗ trợ. 
+
   ** Regions and Availability Zones
 
   ** Security Groups
