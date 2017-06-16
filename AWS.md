@@ -16,7 +16,7 @@
     * Từ console dashboard chọn **Launch Instance**
     * Chọn một **AMI** (một image máy ảo được tạo bởi amazon) 
     * Chọn **Instance Type** (Instance Type là các cấu hình máy ảo được amazon định nghĩa trước ví dụ: t2.micro)
-    * Chọn Review and Launch
+    * Chọn **Review and Launch**
     * Tại **Review and Launch** chọn các option cho **Security Groups**:
       * Chọn **Edit security groups**
       * Trong **Configure Security Group**, chọn **Select an existing security group**
@@ -26,7 +26,28 @@
     * Chọn key có sẵn hoặc tạo key mới
     * Chọn **View Instances** để quay lại màn hình console
 
-  * 
+  * Kết nối đến instance
+    Có một vài cách để kết nối đến 1 instance được tạo ra ở trên. Tuy nhiên có hai cách phổ biến nhất đó là dùng       web browser và ssh. Phần này cách bạn có thể xem cụ thể:
+    * Kết nối bằng browser
+      * Cài java và enable nó trên browser
+      * Từ Amazon EC2 console chọn **Instances**
+      * Chọn một instance và **Connect**
+      * Chọn **A Java SSH client directly from my browser (Java required)**
+      * Amazone EC2 sẽ tự động xác nhận DNS của instance và tạo public DNS cho bạn. Hoàn thành quá trình trên và chọn **Launch SSH Client**
+        * Nhập thông tin đăng nhập
+        * Trong **Private Key Path** chọn path đến file private key của bạn.
+      * Chọn **run** (nếu cần thiết chọn Yes để xác nhận certificate)
+
+    * Kết nối bằng ssh 
+      * Setting ssh config: 
+        ```
+        Host Your_Host
+        Hostname EC2_HOST
+        Port 22
+        User Your_Username
+        IdentityFile FULL_PATH_TO_PRIVATE_KEY_FILE
+        ```
+      *ssh: ```ssh  Your_Host```
 
 
 #### ECS
