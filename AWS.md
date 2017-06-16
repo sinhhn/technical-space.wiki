@@ -113,7 +113,7 @@
 
 
 #### ElastiCache
-Trong ứng dụng web, chúng ta thường nghe tới khái niệm cache. *ElastiCache* là một service hỗ trợ đơn giản quá trình user setup, quản lý và mở rộng một môi trường môi trường cache trong mem phân tán. 
+Trong ứng dụng web, chúng ta thường nghe tới khái niệm cache. *ElastiCache* là một service hỗ trợ đơn giản quá trình user setup, quản lý và mở rộng một môi trường cache phân tán. 
 
 ### Storage
 #### S3
