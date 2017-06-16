@@ -58,18 +58,18 @@
   Amazon RDS(Amazon Relational Database Service) là một cloud service của Amazon. RDS giúp cho việc cài đặt, mở  rộng, một Relational Database trở nên dễ dàng hơn.
 
 * Các thành phần của RDS
-  ** DB Instance
+  * DB Instance
      Là một database environment trên cloud. Một DB instance có thể chứa nhiều database user tương tác với database instance đó qua cùng công cụ và ứng dụng. Mỗi một DB instance tương ứng chạy một DB Engine. Mỗi DB Engine lại có các chức năng mà engine đó hỗ trợ. 
 
-  ** Regions and Availability Zones
+  * Regions and Availability Zones
      Khu vực chứa DB instance. Ví dụ như **North America, Europe, or Asia**
 
-  ** Security Groups
+  * Security Groups
      Security group định nghĩa kiểm soát truy cập đến DB. Tức là chỉ khi set DB instance sử dụng một security group xác định nào đó thì chỉ những client thoả mãn điều kiện của group đó mới có quyền truy cập vào DB.
 
-  ** DB Parameter Groups
+  * DB Parameter Groups
 
-  ** DB Option Groups
+  * DB Option Groups
 
 #### DynamoDB
 #### ElastiCache
