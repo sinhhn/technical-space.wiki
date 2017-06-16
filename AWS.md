@@ -84,11 +84,13 @@
 
   * Programmatic interfaces
     Là các thư viện được viết bằng nhiều ngôn ngữ khác nhau, cung cấp API để làm việc vs RDS.
+
 | Resource   |      Description      |
 |------------|:---------------------:|
 | col 1 is   |  left-aligned.        |
 | col 2 is   |    centered           |
 | col 3 is   | right-aligned         |
+
     
 #### DynamoDB
 #### ElastiCache
