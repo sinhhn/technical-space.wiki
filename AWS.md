@@ -92,7 +92,9 @@
     | Amazon RDS API   |Dùng cho mục đích trực tiếp sử dụng các RDS API. Chi tiết xem thêm [tại đây](http://docs.aws.amazon.com/AmazonRDS/latest/APIReference/)         |
 
     
-#### DynamoDB
+####. DynamoDB
+* Overview
+  DynamoDB
 #### ElastiCache
 #### RedShift
 
