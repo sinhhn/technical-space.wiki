@@ -68,9 +68,28 @@
      Security group định nghĩa kiểm soát truy cập đến DB. Tức là chỉ khi set DB instance sử dụng một security group xác định nào đó thì chỉ những client thoả mãn điều kiện của group đó mới có quyền truy cập vào DB.
 
   * DB Parameter Groups
+    Một DB Parameter Group là tập các tham số định nghĩa ra để config một hay nhiều DB instance. Tức là chẳng hạn khi bạn có 1 cluster có nhiều DB instance sử dụng MySQL. Khi đó bạn muốn config cho các instance này có tham số giống nhau bạn có thể sử dụng DB Parameter Group.
 
   * DB Option Groups
+    Một DB Option Group chứa các tool đi kèm đối với mỗi Database engine xác định. 
+* RDS interface
+  Như các service khác của Amazon, RDS cũng được cung cấp các interface tương tác với client.
 
+  * Amazon RDS Console
+    Là một web-base user interface. Từ console bạn có thể thực hiện hầu hết các task bạn cần đối với RDS. Tham khảo thêm [tại đây](https://console.aws.amazon.com/rds/)
+
+  * Command Line Tools
+    Commnad Line Tool là một user interface tương tác trực tiếp với RDS Api. 
+    Bạn có thể tham khảo thêm [tại đây](http://docs.aws.amazon.com/cli/latest/reference/rds/index.html)
+
+  * Programmatic interfaces
+    Là các thư viện được viết bằng nhiều ngôn ngữ khác nhau, cung cấp API để làm việc vs RDS.
+| Resource   |      Description      |
+|------------|:---------------------:|
+| col 1 is   |  left-aligned.        |
+| col 2 is   |    centered           |
+| col 3 is   | right-aligned         |
+    
 #### DynamoDB
 #### ElastiCache
 #### RedShift
