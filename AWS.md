@@ -2,6 +2,7 @@
 ### Compute
 #### EC2
 * Overview
+
   EC2(Amazon Elastic Compute Cloud) là một dịch vụ cloud service(nền tảng tính toán trên cloud) của Amazon. EC2 giúp giảm chi phí cho phát triển cũng như vận hành.
 ![EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/images/overview_getting_started.png)
  
