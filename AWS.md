@@ -106,8 +106,10 @@
     Khi tạo 1 *table*, ngoài *table name* chúng ta phải định nghĩa *primary key* của table đó. Cũng như khái niệm *PK* trong các database khác, 2 item bất kỳ của table không thể có giá trị *PK* giống nhau. Các loại *Primary Key* được support bởi DynamoDB:
 
      * Partition key
+
        Đây là 1 loại *PK* đơn giản được tạo bằng cách kết hợp 1 hoặc nhiều attributte lại với nhau. 
-     * Partition key and sort key 
+     * Partition key and sort key
+ 
        Với loại này *PK* gồm có 2 thành phần chính. Một là *Partition key* còn lại là *sort key*
 
   * Secondary Indexes
