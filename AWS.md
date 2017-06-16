@@ -92,9 +92,17 @@
     | Amazon RDS API   |Dùng cho mục đích trực tiếp sử dụng các RDS API. Chi tiết xem thêm [tại đây](http://docs.aws.amazon.com/AmazonRDS/latest/APIReference/)         |
 
     
-####. DynamoDB
+#### DynamoDB
 * Overview
-  DynamoDB
+  DynamoDB là một database dạng NoSQL được Amazon cung cấp như một service trên cloud của mình. Để hiểu rõ về NoSQL các bạn có thể tham khảo [tại đây](https://vi.wikipedia.org/wiki/NoSQL).
+* Các khái niệm trong DynamoDB
+  * Tables
+  * Items
+  * Attributes
+  * Primary Key
+  * Secondary Indexes
+
+
 #### ElastiCache
 #### RedShift
 
