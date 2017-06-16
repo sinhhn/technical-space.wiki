@@ -12,12 +12,14 @@
 
 * Sử dụng EC2
   * Tạo Instance
-    * Kết nối tới aws console tại https://console.aws.amazon.com/ec2/
+    * Kết nối tới Amazon EC2 console tại https://console.aws.amazon.com/ec2/
     * Từ console dashboard chọn ``Launch Instance``
-    * Chọn một AMI (một image máy ảo được tạo bởi amazon) 
-    * Chọn Instance Type (Instance Type là các cấu hình máy ảo được amazon định nghĩa trước ví dụ: t2.micro)
+    * Chọn một **AMI** (một image máy ảo được tạo bởi amazon) 
+    * Chọn **Instance Type** (Instance Type là các cấu hình máy ảo được amazon định nghĩa trước ví dụ: t2.micro)
     * Chọn Review and Launch
-    * Tại Review and Launch
+    * Tại Review and Launch chọn các option cho **Security Groups**:
+      * Chọn **Edit security groups**
+      * Trong **Configure Security Group**, chọn **Select an existing security group**
 
   * 
 
