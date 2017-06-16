@@ -128,11 +128,22 @@
   * Tạo bucket
     * Đăng nhập vào **AWS Management Console**
     * Chọn **Create bucket**
-      ![Create Bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/create-bucket.png)
+        ![Create Bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/create-bucket.png)
     * Điền **Bucket Name**. Tham khảo rule [tại đây](http://amzn.to/2sz5yIp)
     * Chọn **Region** bạn muốn.
     * Chọn **Create**
 　　　　 ![Chi tiết](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/gsg-create-bucket-name-region.png)
+
+  * Add vào Bucket
+    * Trong **Bucket Name** list, chọn bucket muốn add file.
+       ![Bucket Select](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
+    * Chọn **Upload**
+       ![Upload](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-upload.png)
+    * Trong **Upload** dialog box, chọn **Add files**
+       ![Select](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/upload-add-files.png)
+    * Chọn file để upload và chọn **Open**
+    * Chọn **Upload**
+       ![Upfile](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/upload-display-files.png)
 
 
 
