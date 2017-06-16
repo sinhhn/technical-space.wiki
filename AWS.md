@@ -119,7 +119,22 @@
 #### S3
 * Overview
   Amazon S3(Amazon Simple Storage Service) là một cloud service cung cấp dịch vụ lưu trữ cho internet. Bạn có thể sử dụng S3 để lưu trữ và sử dụng data ở bất cứ thời điểm nào, từ bất kỳ đâu trên web. S3 cho phép bạn thực hiện các task qua AWS Console. Tham khảo hình dưới đây
-![AWS Console](https://goo.gl/photos/BbR2VGMifnCt6snf8)
+
+* Sử dụng S3
+  * Đăng ký S3
+    * Chọn **Get started with Amazon S3** [tại đây](https://aws.amazon.com/s3/)
+    * Làm theo hướng dẫn 
+
+  * Tạo bucket
+    * Đăng nhập vào **AWS Management Console**
+    * Chọn **Create bucket**
+      ![Create Bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/create-bucket.png)
+    * Điền **Bucket Name**. Tham khảo rule [tại đây](http://amzn.to/2sz5yIp)
+    * Chọn **Region** bạn muốn.
+    * Chọn **Create**
+　　　　 ![Chi tiết](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/gsg-create-bucket-name-region.png)
+
+
 
 #### EFS
 #### Glacier
