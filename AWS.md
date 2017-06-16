@@ -130,6 +130,7 @@
 
     * Đăng nhập vào **AWS Management Console**
     * Chọn **Create bucket**
+
         ![Create Bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/create-bucket.png)
 
     * Điền **Bucket Name**. Tham khảo rule [tại đây](http://amzn.to/2sz5yIp)
@@ -140,6 +141,7 @@
   * Add vào Bucket
 
     * Trong **Bucket Name** list, chọn bucket muốn add file.
+
        ![Bucket Select](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
     * Chọn **Upload**
        ![Upload](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-upload.png)
@@ -153,6 +155,7 @@
   * View file trên bucket
 
     * Chọn bucket vừa tạo
+
       ![bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
     
     * Trong **Name** list, chọn **check box next to the object that you uploaded**, sau đó chọn ** Download**
@@ -161,6 +164,7 @@
   * Di chuyển 1 file
 
     * Chọn bucket vừa tạo
+
       ![bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
 
     * **Create Folder** và đặt tên folder đó. Sau đó chọn **Save**
@@ -179,6 +183,7 @@
  * Xoá file
 
     * Chọn bucket vừa tạo
+
       ![bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
 
     * Chọn file cần xoá, chọn **More** và chọn **Delete**
