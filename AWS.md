@@ -111,10 +111,6 @@
 
     Trong DynamoDB bạn có thể đọc dữ liệu dựa vào *Primary Key*. Tuy nhiên nếu bạn muốn lấy dữ liệu dựa trên một *attribute* nào đó khác, thì bạn có thể sử dụng *Secondary Index*. 
 
-
-#### ElastiCache
-Trong ứng dụng web, chúng ta thường nghe tới khái niệm cache. *ElastiCache* là một service hỗ trợ đơn giản quá trình user setup, quản lý và mở rộng một môi trường cache phân tán. 
-
 ### Storage
 #### S3
 #### EFS
