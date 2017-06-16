@@ -119,7 +119,7 @@
 #### S3
 * Overview
   Amazon S3(Amazon Simple Storage Service) là một cloud service cung cấp dịch vụ lưu trữ cho internet. Bạn có thể sử dụng S3 để lưu trữ và sử dụng data ở bất cứ thời điểm nào, từ bất kỳ đâu trên web. S3 cho phép bạn thực hiện các task qua AWS Console. Tham khảo hình dưới đây
-![AWS Console](https://flic.kr/p/VzPpKm)
+![AWS Console](https://goo.gl/photos/BbR2VGMifnCt6snf8)
 
 #### EFS
 #### Glacier
