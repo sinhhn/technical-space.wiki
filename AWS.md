@@ -108,6 +108,7 @@
      * Partition key and sort key: Với loại này *PK* gồm có 2 thành phần chính. Một là *Partition key* còn lại là *sort key*
 
   * Secondary Indexes
+
     Trong DynamoDB bạn có thể đọc dữ liệu dựa vào *Primary Key*. Tuy nhiên nếu bạn muốn lấy dữ liệu dựa trên một *attribute* nào đó khác, thì bạn có thể sử dụng *Secondary Index*. 
 
 
