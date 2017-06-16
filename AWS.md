@@ -147,10 +147,36 @@
        ![Upfile](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/upload-display-files.png)
 
 
+  * View file trên bucket
+    * Chọn bucket vừa tạo
+      ![bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
+    
+    * Trong **Name** list, chọn **check box next to the object that you uploaded**, sau đó chọn ** Download**
+      ![down](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/download-select-box.png)
 
-#### EFS
-#### Glacier
-#### Storage Gateway
+  * Di chuyển 1 file
+    * Chọn bucket vừa tạo
+      ![bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
 
+    * **Create Folder** và đặt tên folder đó. Sau đó chọn **Save**
+      ![create](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-create-folder.png)
 
-### Artificial intelligence
+    * Trong **Name** list, chọn thư mục được tạo ở trên
+      ![folder](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-folder-name.png)
+
+    * Chọn **More**, và chọn **Paste** 
+      ![more](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/more-menu-paste.png)
+      ![paste](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/more-menu-paste.png) 
+
+    * Chọn **Paste**
+      ![paste_img](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/copy-and-paste.png)
+
+ * Xoá file
+    * Chọn bucket vừa tạo
+      ![bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
+
+    * Chọn file cần xoá, chọn **More** và chọn **Delete**
+      ![Delete](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/more-menu-delete.png)
+
+    * Chọn **Delete**
+      ![delfile](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/objects-delete-confirm.png)
