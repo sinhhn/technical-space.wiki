@@ -27,6 +27,7 @@
     * Chọn **View Instances** để quay lại màn hình console
 
   * Kết nối đến instance
+
     Có một vài cách để kết nối đến 1 instance được tạo ra ở trên. Tuy nhiên có hai cách phổ biến nhất đó là dùng       web browser và ssh. Phần này cách bạn có thể xem cụ thể:
     * Kết nối bằng browser
       * Cài java và enable nó trên browser
