@@ -93,8 +93,7 @@
                          * [PHP]()
                          * [Python]()
                          * [Ruby]()
-                         * [.NET]()
-           |
+                         * [.NET]()|
     | Amazon RDS API   | right-aligned         |
 
     
