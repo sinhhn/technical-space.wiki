@@ -129,6 +129,7 @@
     * Đăng nhập vào **AWS Management Console**
     * Chọn **Create bucket**
         ![Create Bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/create-bucket.png)
+
     * Điền **Bucket Name**. Tham khảo rule [tại đây](http://amzn.to/2sz5yIp)
     * Chọn **Region** bạn muốn.
     * Chọn **Create**
