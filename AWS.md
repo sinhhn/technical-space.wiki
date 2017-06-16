@@ -103,9 +103,7 @@
   * Attributes
     Mỗi 1 item lại được tạo bởi một hoặc nhiều attribute. Một attribute được xem như là một phần tử data. Ví dụ một *Department* item có thể có các attribute như là *DepartmentID*, *Name*, *Manager*.
   * Primary Key
-    Khi tạo 1 *table*, ngoài *table name* chúng ta phải định nghĩa *primary key* của table đó. Cũng như khái niệm *PK* trong các database khác, 2 item bất kỳ của table không thể có giá trị *PK* giống nhau. 
-
-   Các loại *Primary Key* được support bởi DynamoDB:
+    Khi tạo 1 *table*, ngoài *table name* chúng ta phải định nghĩa *primary key* của table đó. Cũng như khái niệm *PK* trong các database khác, 2 item bất kỳ của table không thể có giá trị *PK* giống nhau. Các loại *Primary Key* được support bởi DynamoDB:
 
      * Partition key
        Đây là 1 loại *PK* đơn giản được tạo bằng cách kết hợp 1 hoặc nhiều attributte lại với nhau. 
