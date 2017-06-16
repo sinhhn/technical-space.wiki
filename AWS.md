@@ -89,7 +89,7 @@
     |------------------|-----------------------|
     | AWS SDK          |Chứa Code, Libraries, tools, documentation và templates. [Download](https://aws.amazon.com/code/)      |
     | Libraries        |Chứa các thư viện, tutorial, và sample code ([Java](https://goo.gl/L4GpmH), [PHP](https://goo.gl/7H4CWY), [Python](https://goo.gl/rGN27b), [Ruby](https://goo.gl/rnN4Yx), [.NET](https://goo.gl/Fj2uQD))|
-    | Amazon RDS API   | right-aligned         |
+    | Amazon RDS API   |Dùng cho mục đích trực tiếp sử dụng các RDS API. Chi tiết xem thêm [tại đây](http://docs.aws.amazon.com/AmazonRDS/latest/APIReference/)         |
 
     
 #### DynamoDB
