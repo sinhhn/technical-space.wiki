@@ -86,9 +86,15 @@
     Là các thư viện được viết bằng nhiều ngôn ngữ khác nhau, cung cấp API để làm việc vs RDS.
 
     | Resource         |      Description      |
-    |------------------|:---------------------:|
+    |------------------|-----------------------|
     | AWS SDK          |Chứa Code, Libraries, tools, documentation và templates. [Download](https://aws.amazon.com/code/)      |
-    | Libraries        |    centered           |
+    | Libraries        |Chứa các thư viện, tutorial, và sample code
+                         * [Java]()
+                         * [PHP]()
+                         * [Python]()
+                         * [Ruby]()
+                         * [.NET]()
+           |
     | Amazon RDS API   | right-aligned         |
 
     
