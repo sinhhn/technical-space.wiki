@@ -122,10 +122,12 @@
 
 * Sử dụng S3
   * Đăng ký S3
+
     * Chọn **Get started with Amazon S3** [tại đây](https://aws.amazon.com/s3/)
     * Làm theo hướng dẫn 
 
   * Tạo bucket
+
     * Đăng nhập vào **AWS Management Console**
     * Chọn **Create bucket**
         ![Create Bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/create-bucket.png)
@@ -136,6 +138,7 @@
 　　　　 ![Chi tiết](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/gsg-create-bucket-name-region.png)
 
   * Add vào Bucket
+
     * Trong **Bucket Name** list, chọn bucket muốn add file.
        ![Bucket Select](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
     * Chọn **Upload**
@@ -148,6 +151,7 @@
 
 
   * View file trên bucket
+
     * Chọn bucket vừa tạo
       ![bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
     
@@ -155,6 +159,7 @@
       ![down](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/download-select-box.png)
 
   * Di chuyển 1 file
+
     * Chọn bucket vừa tạo
       ![bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
 
@@ -172,6 +177,7 @@
       ![paste_img](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/copy-and-paste.png)
 
  * Xoá file
+
     * Chọn bucket vừa tạo
       ![bucket](http://docs.aws.amazon.com/AmazonS3/latest/gsg/images/choose-bucket-name.png)
 
