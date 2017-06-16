@@ -96,27 +96,31 @@
 * Overview
   DynamoDB là một database dạng NoSQL được Amazon cung cấp như một service trên cloud của mình. Để hiểu rõ về NoSQL các bạn có thể tham khảo [tại đây](https://vi.wikipedia.org/wiki/NoSQL).
 * Các khái niệm trong DynamoDB
-  * Tables
+  * **Tables**
 
     Tables là khái niệm tương đồng với các Database management system khác. *DynamoDB* lưu trữ dữ liệu dưới dạng các table. Một table là một collection của data. 
   * Items
 
     Mỗi table lại chứa nhiều item. Một item là một group của các attribute. Trong *DynamoDB*, mỗi table không bị giới hạn số lượng item mà nó chứa. 
-  * Attributes
+  * **Attributes**
 
     Mỗi 1 item lại được tạo bởi một hoặc nhiều attribute. Một attribute được xem như là một phần tử data. Ví dụ một *Department* item có thể có các attribute như là *DepartmentID*, *Name*, *Manager*.
-  * Primary Key
+  * **Primary Key**
 
     Khi tạo 1 *table*, ngoài *table name* chúng ta phải định nghĩa *primary key* của table đó. Cũng như khái niệm *PK* trong các database khác, 2 item bất kỳ của table không thể có giá trị *PK* giống nhau. Các loại *Primary Key* được support bởi DynamoDB:
      * Partition key: Đây là 1 loại *PK* đơn giản được tạo bằng cách kết hợp 1 hoặc nhiều attributte lại với nhau. 
      * Partition key and sort key: Với loại này *PK* gồm có 2 thành phần chính. Một là *Partition key* còn lại là *sort key*
 
-  * Secondary Indexes
+  * **Secondary Indexes**
 
     Trong DynamoDB bạn có thể đọc dữ liệu dựa vào *Primary Key*. Tuy nhiên nếu bạn muốn lấy dữ liệu dựa trên một *attribute* nào đó khác, thì bạn có thể sử dụng *Secondary Index*. 
 
 ### Storage
 #### S3
+* Overview
+  Amazon S3(Amazon Simple Storage Service) là một cloud service cung cấp dịch vụ lưu trữ cho internet. Bạn có thể sử dụng S3 để lưu trữ và sử dụng data ở bất cứ thời điểm nào, từ bất kỳ đâu trên web. S3 cho phép bạn thực hiện các task qua AWS Console. Tham khảo hình dưới đây
+![AWS Console](https://flic.kr/p/VzPpKm)
+
 #### EFS
 #### Glacier
 #### Storage Gateway
