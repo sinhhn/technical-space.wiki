@@ -50,12 +50,27 @@
         ```
       * ssh: ```ssh  Your_Host```
 
+### Database
+#### RDS
+* Overview
+Amazon RDS(Amazon Relational Database Service) là một cloud service của Amazon. RDS giúp cho việc cài đặt, mở rộng, một Relational Database trở nên dễ dàng hơn.
 
-#### ECS
+* Các thành phần của RDS
+  ** DB Instance
+     Là một database environment trên cloud. Một DB instance có thể chứa nhiều database user tương tác với database instance đó qua cùng công cụ và ứng dụng. Mỗi một DB instance tương ứng chạy một DB Engine. Mỗi DB Engine lại có các chức năng mà engine đó hỗ trợ. 
+  ** Regions and Availability Zones
+
+  ** Security Groups
+
+  ** DB Parameter Groups
+
+  ** DB Option Groups
+
+#### DynamoDB
+#### ElastiCache
+#### RedShift
 
 ### Storage
-
-### Database
 
 
 ### Artificial intelligence
