@@ -135,7 +135,48 @@ Biểu đồ tuần tự của thiết kế trên:
 Trước hết, bạn nghĩ về thiết kế trên như thế nào. Rõ ràng nó đảm bảo điều yêu cầu đặt ra. Tuy nhiê, bạn hãy để ý đến hàm ```statement```. Nó đang làm quá nhiều thứ mà đáng nhẽ ra nó nên được thực hiện bởi những hàm riêng lẻ của các ```class``` khác nhau. 
 Ban đầu thì có thể bạn thấy việc viết code không clean nó không có vấn đề gì cả. Tuy nhiên, vấn đề sẽ thực sự xảy ra khi bạn cần thay đổi, mở rộng hoặc sửa chữa nó. Chẳng hạn như chương trình trên, giả sử bạn muốn ```statement``` trả lại file HTML để up lên web thì sao. Bạn sẽ không tái sử dụng được logic nào ở trên cả. Ngoài cách copy và sửa những gì cần sửa. Cơ mà theo cách đó vẫn không ổn chút nào cả. Khi bạn copy ```statement``` ở trên thành ```htmlStatement``` và chẳng may logic cần thay đổi về cách tính point hoặc tính số tiền thì thế nào. Bạn phải sửa cả hai hàm nói trên. Điều này thật tồi tệ phải không.
 
-### Bước đầu tiên của việc ``Refactoring``
+### Bước đầu tiên của ``Refactoring``
+Khi bắt đầu thực hiện ``Refactoring`` chúng ta hãy bắt tay vào với đoạn logic dài dòng. Nhiều khả năng ta sẽ chia được đoạn này thành nhiều hàm con cho ngắn gọn.
+Ta bắt đầu với hàm ```statement``` nói trên:
+```
+    public String statement() {
+        double totalAmount = 0.0;
+        int frequentRenterPoints = 0;
+        Enumeration rentals = _rentals.elements();
+        String result = "Rental Record for " + getName() + "\n";
+        while (rentals.hasMoreElements()) {
+            double thisAmount = 0;
+            Rental each = (Rental) rentals.nextElement();
+            // Start here
+            switch (each.getMovie().getPriceCode()) {
+                case Movie.REGULAR:
+                    thisAmount += 2;
+                    if (each.getDaysRented() > 2)
+                        thisAmount += (each.getDaysRented() - 2) * 1.5;
+                    break;
+                case Movie.CHILDRENS:
+                    thisAmount += 1.5;
+                    if (each.getDaysRented() > 3)
+                        thisAmount += (each.getDaysRented() - 3) * 1.5;
+                    break;
+                case Movie.NEW_RELEASE:
+                    thisAmount += each.getDaysRented();
+                    break;
+            }
+            // End here
+            frequentRenterPoints++;
+            if ((each.getMovie().getPriceCode() == Movie.NEW_RELEASE) && each.getDaysRented() > 1)
+                frequentRenterPoints++;
+            result += "\t" + each.getMovie().getTitle() + "\t" + String.valueOf(thisAmount) + "\n";
+            totalAmount += thisAmount;
+
+        }
+        result += "Amound owed is " + String.valueOf(totalAmount) + "\n";
+        result += "you earned " + String.valueOf(frequentRenterPoints) + " frequent points";
+        return result;
+    }
+```
+
 
 
 
