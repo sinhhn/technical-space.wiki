@@ -127,11 +127,15 @@ public class Customer {
     }
 }
 ```
-### Phân tích ví dụ trên
-Ta hãy xem qua biểu đồ tuần tự của thiết kế trên
+Biểu đồ tuần tự của thiết kế trên:
+
 ![sequence-1](https://github.com/sinhhn/technical-space/blob/master/images/SequenceDiagram1.png)
 
+### Phân tích thiết kế
+Trước hết, bạn nghĩ về thiết kế trên như thế nào. Rõ ràng nó đảm bảo điều yêu cầu đặt ra. Tuy nhiê, bạn hãy để ý đến hàm ```statement```. Nó đang làm quá nhiều thứ mà đáng nhẽ ra nó nên được thực hiện bởi những hàm riêng lẻ của các ```class``` khác nhau. 
+Ban đầu thì có thể bạn thấy việc viết code không clean nó không có vấn đề gì cả. Tuy nhiên, vấn đề sẽ thực sự xảy ra khi bạn cần thay đổi, mở rộng hoặc sửa chữa nó. Chẳng hạn như chương trình trên, giả sử bạn muốn ```statement``` trả lại file HTML để up lên web thì sao. Bạn sẽ không tái sử dụng được logic nào ở trên cả. Ngoài cách copy và sửa những gì cần sửa. Cơ mà theo cách đó vẫn không ổn chút nào cả. Khi bạn copy ```statement``` ở trên thành ```htmlStatement``` và chẳng may logic cần thay đổi về cách tính point hoặc tính số tiền thì thế nào. Bạn phải sửa cả hai hàm nói trên. Điều này thật tồi tệ phải không.
 
+### Bước đầu tiên của việc ``Refactoring``
 
 
 
