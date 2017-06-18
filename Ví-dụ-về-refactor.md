@@ -99,7 +99,6 @@ public class Customer {
         while (rentals.hasMoreElements()) {
             double thisAmount = 0;
             Rental each = (Rental) rentals.nextElement();
-
             switch (each.getMovie().getPriceCode()) {
                 case Movie.REGULAR:
                     thisAmount += 2;
@@ -128,6 +127,7 @@ public class Customer {
     }
 }
 ```
+### Phân tích ví dụ trên
 
 
 
