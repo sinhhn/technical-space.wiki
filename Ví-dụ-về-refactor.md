@@ -128,7 +128,8 @@ public class Customer {
 }
 ```
 ### Phân tích ví dụ trên
-
+Ta hãy xem qua biểu đồ tuần tự của thiết kế trên
+![sequence-1](https://github.com/sinhhn/technical-space/blob/master/images/SequenceDiagram1.png)
 
 
 
