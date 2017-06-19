@@ -217,7 +217,7 @@ Trước hết, hãy để ý đoạn ```switch``` ở trên. Trong đoạn này
         return thisAmount;
     }
 ```
-Ta lại thấy rằng, hàm ```getAmountFor``` được extract ra ở trên nhận tham số là 1 đối tượng của Rental và trả về 1 giá trị double vì vậy nó chẳng liên quán gì đến ```class Customer``` ở đây. Thế nên, ta hãy ```move``` nó về với ```Rental```
+Ta lại thấy rằng, hàm ```getAmountFor``` được extract ra ở trên nhận tham số là 1 đối tượng của Rental và trả về 1 giá trị double vì vậy nó chẳng liên quán gì đến ```class Customer``` ở đây. Thế nên, ta hãy ```move``` nó về với ```Rental``` và tiến hành sửa tên cho dễ hiểu:
 ```
 class Rental {
     private Movie _movie;
@@ -293,7 +293,6 @@ public class Customer {
         result += "You earned " + String.valueOf(frequentRenterPoints) + "frequent renter points";
         return result;
     }
-
 }
 
 ```
