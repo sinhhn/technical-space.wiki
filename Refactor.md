@@ -292,4 +292,6 @@ public class Customer {
 }
 
 ```
+Lúc này class diagram trở thành
+![cd-2](https://github.com/sinhhn/technical-space/blob/master/images/class%20diagram%202.png)
 
