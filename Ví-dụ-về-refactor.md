@@ -17,10 +17,6 @@ Dựa vào yêu cầu trên, ta có thể phân tích bài toán như sau:
 
 ![1](https://github.com/sinhhn/technical-space/blob/master/images/technical%20space.jpg?raw=true)
 
-Phân tích:
-* Mỗi customer sẽ có n rental
-* Mỗi rental sẽ có n movie
-
 Cài đặt:
 * **Movie** class
 
