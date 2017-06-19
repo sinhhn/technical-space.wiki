@@ -160,7 +160,7 @@ Ta bắt đầu với hàm ```statement``` nói trên:
                         thisAmount += (each.getDaysRented() - 3) * 1.5;
                     break;
                 case Movie.NEW_RELEASE:
-                    thisAmount += each.getDaysRented();
+                    thisAmount += each.getDaysRented() * 3;
                     break;
             }
             // End here
@@ -176,10 +176,47 @@ Ta bắt đầu với hàm ```statement``` nói trên:
         return result;
     }
 ```
+Trước hết, hãy để ý đoạn ```switch``` ở trên. Trong đoạn này, logic của chúng ta xoay quanh ```each``` và ```thisAmount```. Trong 2 biến này, ```each``` không bị thay đổi bởi logic ở trên. Ngược lại ```thisAmount``` thì có. Đến đây chúng ta hãy nhớ rằng: **Đối với những biến không thay đổi giá trị thì chúng ta có thể pass nó như là parameter cho một method được. Còn với những biến bị thay đổi giá trị thì cần phải cẩn thận**. Tiếp tục để ý rằng ```thisAmount``` được thay đổi trong mỗi điều kiện của ```switch``` vì vậy ta có thể xem nó như 1 giá trị được trả về từ logic nằm trong ```switch```. Vì vậy ta có thể extract như sau:
+```
+    public String statement() {
+        double totalAmount = 0;
+        int frequentRenterPoints = 0;
+        Enumeration rentals = _rentals.elements();
+        String result = "Rental Record for " + getName() + "\n";
+        while (rentals.hasMoreElements()) {
+            Rental each = (Rental) rentals.nextElement();
+            double thisAmount = getAmountFor(each);
+            frequentRenterPoints++;
+            if ((each.getMovie().getPriceCode() == Movie.NEW_RELEASE) && each.getDaysRented() > 1)
+                frequentRenterPoints++;
+            result += "\t" + each.getMovie().getTitle() + "\t" + String.valueOf(thisAmount) + "\n";
+            totalAmount += thisAmount;
+
+        }
+        result += "Amount owed is " + String.valueOf(totalAmount) + "\n";
+        result += "You earned " + String.valueOf(frequentRenterPoints) + "frequent renter points";
+        return result;
+    }
+    private double getAmountFor(Rental each) {
+        double thisAmount = 0;
+        switch (each.getMovie().getPriceCode()) {
+            case Movie.REGULAR:
+                thisAmount += 2;
+                if (each.getDaysRented() > 2)
+                    thisAmount += (each.getDaysRented() - 2) * 1.5;
+                break;
+            case Movie.NEW_RELEASE:
+                thisAmount += each.getDaysRented() * 3;
+                break;
+            case Movie.CHILDRENS:
+                thisAmount += 1.5;
+                if (each.getDaysRented() > 3)
+                    thisAmount += (each.getDaysRented() - 3) * 1.5;
+                break;
+        }
+        return thisAmount;
+    }
+```
 
 
 
-
-## Extract to method
-## Move method
-## Xoá biến temp
