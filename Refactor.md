@@ -292,6 +292,28 @@ public class Customer {
 }
 
 ```
-Lúc này class diagram trở thành
+Lúc này class diagram trở thành:
+
 ![cd-2](https://github.com/sinhhn/technical-space/blob/master/images/class%20diagram%202.png)
+
+Tiếp tục phân tích hàm ```getCharge``` của ```class Rental``` nói trên. Trong hàm này, thisAmount không bị thay đổi và dùng để tính ```totalAmount```. Vì vậy, ta có thể sửa 1 chút nữa:
+```
+    public String statement() {
+        double totalAmount = 0;
+        int frequentRenterPoints = 0;
+        Enumeration rentals = _rentals.elements();
+        String result = "Rental Record for " + getName() + "\n";
+        while (rentals.hasMoreElements()) {
+            Rental each = (Rental) rentals.nextElement();
+            frequentRenterPoints++;
+            if ((each.getMovie().getPriceCode() == Movie.NEW_RELEASE) && each.getDaysRented() > 1)
+                frequentRenterPoints++;
+            result += "\t" + each.getMovie().getTitle() + "\t" + String.valueOf(each.getCharge()) + "\n";
+            totalAmount += each.getCharge();
+        }
+        result += "Amount owed is " + String.valueOf(totalAmount) + "\n";
+        result += "You earned " + String.valueOf(frequentRenterPoints) + "frequent renter points";
+        return result;
+    }
+```
 
