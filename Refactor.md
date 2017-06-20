@@ -316,4 +316,5 @@ Tiếp tục phân tích hàm ```getCharge``` của ```class Rental``` nói trê
         return result;
     }
 ```
+Có thể bạn sẽ đặt câu hỏi về việc performance vì hàm ```getCharge``` sẽ được gọi 2 lần. Tuy nhiên, việc sử dụng nhiều biến tạm nên là ít nhất có thể để tránh gây rắc rối. 
 
