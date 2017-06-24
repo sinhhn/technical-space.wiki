@@ -47,3 +47,5 @@
   ```
   sudo apt-get install git
   ``` 
+## Tạo jon trong jenkins và setting với Github
+* Tạo job
