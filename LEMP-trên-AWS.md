@@ -1,0 +1,52 @@
+## Mục đích
+Tạo môi trường phát triển ứng dụng Web trên AWS
+
+## Prerequiment
+* EC2 Ubuntu AIM Instance 
+* RDB MySQL Instance
+
+## Setup
+* php
+```
+sudo add-apt-repository ppa:ondrej/php
+sudo apt-get update
+sudo apt-get -y install php7.1-fpm
+```
+
+* nginx
+```
+sudo apt-get install nginx
+```
+Sau khi nginx được cài đặt xong, tiến hình start service và kiểm tra kết quả cài đặt
+```
+sudo service nginx start
+```
+![nginx](https://github.com/sinhhn/technical-space/blob/master/images/nginx1.png)
+Kết quả hiển thị như trên là đà cài nginx thành công.
+
+## Cấu hình nginx
+* Worker Processes and Worker Connections
+Đây là 2 giá trị đầu tiên chúng ta nên xem xét để tối ưu
+``worker_processes``: Là số process đồng thời có thể được dùng để xử lý các connection đến nginx. Best practice là số này chúng ta dựa vào số core của CPU. Cứ 1 core thì tương đương với 1 ``worker_process``.
+Check số core của cpu:
+```
+grep processor /proc/cpuinfo | wc -l
+```
+Kết quả của ``t2.micro`` là 1
+``worker_connection``: là số kết nối nginx có thể đáp ứng đồng thời trên 1 ``worker_process``. Thông thường nginx sẽ set giá trị mặc định là 768, tuy nhiên ta nhớ rằng, đa phần các browser sẽ tạo 2 connection/server mỗi lần kết nối. Chính vì vậy ta nên chỉnh số này. Tham số này phụ thuộc vào giới hạn của mỗi core của CPU của chúng ta. Hãy kiểm tra giới hạn đó bằng cách sau:
+```
+
+```
+* Chỉnh sửa `` /etc/nginx/nginx.conf``
+```
+sudo vi /etc/nginx/nginx.conf
+```
+ulimit -n   
+```
+Kết quả của ``t2.micro`` là 1024
+Vậy hãy update nginx config:
+``sudo nano /etc/nginx/nginx.conf``
+```
+worker_processes 1;
+worker_connections 1024;
+```
