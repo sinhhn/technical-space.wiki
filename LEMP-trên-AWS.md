@@ -48,5 +48,16 @@ worker_connections 1024;
 ```
 Chú ý rằng, số client mà nginx có thể đáp ứng được đồng thời trong 1s là phép nhân của tham số trên. Tức là với cấu hình như trên chúng ta có thể phục vụ được 1024 clients / 1s.
 
-* Buffer
+### Buffer
+Buffer là vùng đệm nginx dùng để lưu dữ liệu từ client. Khi buffer bị đầy, nginx sẽ lưa ra disk khiến tốc độ truy vấn có thể bị ảnh hưởng.
+**client_body_buffer_size**: Quy định vùng buffer dùng cho các request dạng POST.
+**client_header_buffer_size**: Vùng buffer để lưu header của request
+**client_max_body_size**: Maximum size của request từ client. Nếu request size vượt quá giá trị này thì nginx sẽ trả về lỗi 413 cho client.
+**large_client_header_buffers**: maximum number và size của buffer cho large client headers.
+```
+client_body_buffer_size 10K;
+client_header_buffer_size 1k;
+client_max_body_size 8m;
+large_client_header_buffers 2 1k;
+```
 
