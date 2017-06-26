@@ -39,6 +39,7 @@ ulimit -n
 ```
 Kết quả của ``t2.micro`` là 1024
 Vậy hãy update nginx config:
+
 ``sudo nano /etc/nginx/nginx.conf``
 ```
 worker_processes 1;
