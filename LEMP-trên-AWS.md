@@ -35,12 +35,6 @@ grep processor /proc/cpuinfo | wc -l
 Kết quả của ``t2.micro`` là 1
 ``worker_connection``: là số kết nối nginx có thể đáp ứng đồng thời trên 1 ``worker_process``. Thông thường nginx sẽ set giá trị mặc định là 768, tuy nhiên ta nhớ rằng, đa phần các browser sẽ tạo 2 connection/server mỗi lần kết nối. Chính vì vậy ta nên chỉnh số này. Tham số này phụ thuộc vào giới hạn của mỗi core của CPU của chúng ta. Hãy kiểm tra giới hạn đó bằng cách sau:
 ```
-
-```
-* Chỉnh sửa `` /etc/nginx/nginx.conf``
-```
-sudo vi /etc/nginx/nginx.conf
-```
 ulimit -n   
 ```
 Kết quả của ``t2.micro`` là 1024
