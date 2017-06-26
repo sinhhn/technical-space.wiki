@@ -24,7 +24,7 @@ sudo service nginx start
 ![nginx](https://github.com/sinhhn/technical-space/blob/master/images/nginx1.png)
 Kết quả hiển thị như trên là đà cài nginx thành công.
 
-## Cấu hình nginx
+## Optimize nginx
 * Worker Processes and Worker Connections
 Đây là 2 giá trị đầu tiên chúng ta nên xem xét để tối ưu
 ``worker_processes``: Là số process đồng thời có thể được dùng để xử lý các connection đến nginx. Best practice là số này chúng ta dựa vào số core của CPU. Cứ 1 core thì tương đương với 1 ``worker_process``.
@@ -39,9 +39,11 @@ ulimit -n
 ```
 Kết quả của ``t2.micro`` là 1024
 Vậy hãy update nginx config:
-
-``sudo nano /etc/nginx/nginx.conf``
+``sudo vi /etc/nginx/nginx.conf``
 ```
 worker_processes 1;
 worker_connections 1024;
 ```
+Chú ý rằng, số client mà nginx có thể đáp ứng được đồng thời trong 1s là phép nhân của tham số trên. Tức là với cấu hình như trên chúng ta có thể phục vụ được 1024 clients / 1s.
+* Buffer
+
