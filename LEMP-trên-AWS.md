@@ -26,6 +26,7 @@ Kết quả hiển thị như trên là đà cài nginx thành công.
 
 ## Optimize nginx
 * Worker Processes and Worker Connections
+
   Đây là 2 giá trị đầu tiên chúng ta nên xem xét để tối ưu
 ``worker_processes``: Là số process đồng thời có thể được dùng để xử lý các connection đến nginx. Best practice là số này chúng ta dựa vào số core của CPU. Cứ 1 core thì tương đương với 1 ``worker_process``.
 Check số core của cpu:
