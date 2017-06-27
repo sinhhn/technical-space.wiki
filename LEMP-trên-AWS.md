@@ -5,6 +5,9 @@ Tạo môi trường phát triển ứng dụng Web trên AWS
 * EC2 Ubuntu AIM Instance 
 * RDB MySQL Instance
 
+## Kiến trúc
+![kt](https://github.com/sinhhn/technical-space/blob/master/images/ar.png)
+
 ## Setup
 * php
 ```
@@ -107,5 +110,24 @@ Tạo RDS instance (MySQL) như dưới:
 
 ![rds](https://github.com/sinhhn/technical-space/blob/master/images/rds.png)
 
-## Kết luận
-Đối với từng trường hợp, nhu cầu mà chúng ta có thể lựa chọn tham số cho phù hợp. Tuy nhiên, các tham số này hầu hết sẽ xoay quanh các tham số đã giới thiệu.
+Sau đó từ Webserver ta có thể tạo 1 file PHP để kết nối tới RDS
+```
+<?php
+$dbhost = $_SERVER['RDS_HOSTNAME'];
+$dbport = $_SERVER['RDS_PORT'];
+$dbname = $_SERVER['RDS_DB_NAME'];
+$charset = 'utf8' ;
+
+$dsn = "mysql:host={$dbhost};port={$dbport};dbname={$dbname};charset={$charset}";
+$username = $_SERVER['RDS_USERNAME'];
+$password = $_SERVER['RDS_PASSWORD'];
+
+$pdo = new PDO($dsn, $username, $password);
+?>
+```
+Trong đó: 
+* RDS_HOSTNAME: connection endpoint (ie:techspace-dev.cr182u6pdgv9.ap-northeast-1.rds.amazonaws.com)
+* RDS_PORT: MySQL port (ie 3306)
+* RDS_DB_NAME: RDS Database name
+* RDS_USERNAME: RDS Database user
+* RDS_PASSWORD: RDS Database password
