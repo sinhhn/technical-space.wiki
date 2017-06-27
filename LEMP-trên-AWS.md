@@ -102,6 +102,10 @@ Sau cùng chúng ta restart lại nginx
 ```
 sudo service nginx restart
 ```
+## Kết nối Webserver với RDS
+Tạo RDS instance (MySQL) như dưới:
+
+![rds](https://github.com/sinhhn/technical-space/blob/master/images/rds.png)
 
 ## Kết luận
 Đối với từng trường hợp, nhu cầu mà chúng ta có thể lựa chọn tham số cho phù hợp. Tuy nhiên, các tham số này hầu hết sẽ xoay quanh các tham số đã giới thiệu.
