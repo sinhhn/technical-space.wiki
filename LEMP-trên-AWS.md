@@ -17,7 +17,7 @@ sudo apt-get -y install php7.1-fpm
 ```
 sudo apt-get install nginx
 ```
-Sau khi nginx được cài đặt xong, tiến hình start service và kiểm tra kết quả cài đặt
+Sau khi nginx được cài đặt xong, tiến hành start service và kiểm tra kết quả cài đặt
 ```
 sudo service nginx start
 ```
@@ -68,5 +68,40 @@ large_client_header_buffers 2 1k;
 Việc set timeout cũng có thể làm tăng hiệu năng của performance.
  
 **client_body_timeout** và **client_header_timeout** là thời gian mà server sẽ chờ request header và request body của client kể từ khi request được tạo. Nếu không có body hoặc header được gửi đến, nginx sẽ báo lỗi 408.
-Cuối cùng là **send_timeout**. 
 
+Cuối cùng là **send_timeout**. Giá trị này là khoảng thời gian nginx sẽ chờ giữa 2 operation hoặc reading từ client. Nếu sau khoảng thời gian này client không có hoạt động gì thì nginx sẽ tự động close connection từ client đó.
+```
+client_body_timeout 12;
+client_header_timeout 12;
+keepalive_timeout 15;
+send_timeout 10;
+```
+
+### Gzip Compression
+Gzip giúp chúng ta giảm lượng data transfer trên network. Khi lượng data transfer được giảm thì thời gian nginx dành ra để phục vụ cho 1 request cũng giảm đi. Tuy nhiên chúng ta cũng nên chú ý rằng, nếu zip với hệ số cao thì CPU sẽ bị chiếm nhiều. Thế nên hãy setting nó 1 cách hợp lý
+```
+gzip             on;
+gzip_comp_level  2;
+gzip_min_length  1000;
+gzip_proxied     expired no-cache no-store private auth;
+gzip_types       text/plain application/x-javascript text/xml text/css application/xml;
+```
+
+### Caching file tĩnh
+```
+location ~* .(jpg|jpeg|png|gif|ico|css|js)$ {
+expires 365d;
+}
+```
+### Logging
+```
+access_log off;
+```
+
+Sau cùng chúng ta restart lại nginx
+```
+sudo service nginx restart
+```
+
+## Kết luận
+Đối với từng trường hợp, nhu cầu mà chúng ta có thể lựa chọn tham số cho phù hợp. Tuy nhiên, các tham số này hầu hết sẽ xoay quanh các tham số đã giới thiệu.
