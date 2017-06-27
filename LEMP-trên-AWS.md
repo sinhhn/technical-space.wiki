@@ -64,5 +64,8 @@ client_header_buffer_size 1k;
 client_max_body_size 8m;
 large_client_header_buffers 2 1k;
 ```
-### Timeouts
+### Timeouts 
+Việc set timeout cũng có thể làm tăng hiệu năng của performance.
+ 
+**client_body_timeout** và **client_header_timeout** là thời gian mà server sẽ chờ client 
 
