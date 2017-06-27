@@ -67,5 +67,6 @@ large_client_header_buffers 2 1k;
 ### Timeouts 
 Việc set timeout cũng có thể làm tăng hiệu năng của performance.
  
-**client_body_timeout** và **client_header_timeout** là thời gian mà server sẽ chờ client 
+**client_body_timeout** và **client_header_timeout** là thời gian mà server sẽ chờ request header và request body của client kể từ khi request được tạo. Nếu không có body hoặc header được gửi đến, nginx sẽ báo lỗi 408.
+Cuối cùng là **send_timeout**. 
 
