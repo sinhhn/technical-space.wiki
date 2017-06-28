@@ -7,19 +7,6 @@
 * Deploy
 ## Cài đặt môi trường
 ### Production
-* NodeJs
-  ```
-  curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
-  sudo apt-get install -y nodejs
-  ```
-* Angular CI
-  ```
-  sudo npm install -g @angular/cli
-  ```
-* http-server
-  ```
-  sudo npm install -g http-server
-  ```
 * Java SDK
   ```
   sudo add-apt-repository ppa:webupd8team/java
@@ -32,6 +19,13 @@
   sudo sh -c 'echo deb http://pkg.jenkins.io/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'
   sudo apt-get update
   sudo apt-get install jenkins
+  ```
+
+* PHP
+  ```
+  sudo add-apt-repository ppa:ondrej/php
+  sudo apt-get update
+  sudo apt-get install php7.1 php-fpm7.1 
   ```
 ### Development
 * NodeJs
