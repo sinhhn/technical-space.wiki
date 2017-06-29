@@ -1,12 +1,13 @@
 ## Mục tiêu
-* Tạo project với Angular CLI
+* Cài đặt LEMP
 * Cài đặt Jenkins
 * Tạo job trên Jenkins
 * Setting Webhook giữa Jenkins và Github
-* Cài đặt môi trường production
 * Deploy
+## Kiến trúc
+![CI](https://github.com/sinhhn/technical-space/blob/master/images/CI.png)
 ## Cài đặt môi trường
-### Production
+### Production Environment
 * Java SDK
   ```
   sudo add-apt-repository ppa:webupd8team/java
@@ -27,19 +28,42 @@
   sudo apt-get update
   sudo apt-get install php7.1 php-fpm7.1 
   ```
-### Development
-* NodeJs
+* nginx
   ```
-  curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
-  sudo apt-get install -y nodejs
+  sudo apt-get install nginx
   ```
-* Angular CI
+* Config nginx
+  ``/etc/nginx/sites-available/default``
   ```
-  sudo npm install -g @angular/cli
+  server {
+    listen 80 default_server;
+    listen [::]:80 default_server ipv6only=on;
+
+    server_name ec2-54-64-249-5.ap-northeast-1.compute.amazonaws.com;
+    #server_name localhost;
+    root /var/www/public;
+    index index.php index.html index.htm;
+
+    location / {
+         try_files $uri $uri/ /index.php$is_args$args;
+    }
+
+    location ~ \.php$ {
+        try_files $uri /index.php =404;
+        fastcgi_index index.php;
+        fastcgi_buffers 16 16k;
+        fastcgi_buffer_size 32k;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_pass unix:/var/run/php/php7.1-fpm.sock;
+        include fastcgi_params;
+    }
+
+    location ~ /\.ht {
+        deny all;
+    }
+  }
+
   ```
-* Git
-  ```
-  sudo apt-get install git
-  ``` 
+
 ## Tạo jon trong jenkins và setting với Github
 * Tạo job
