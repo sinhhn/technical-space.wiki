@@ -39,7 +39,7 @@
     listen 80 default_server;
     listen [::]:80 default_server ipv6only=on;
 
-    server_name ec2-54-64-249-5.ap-northeast-1.compute.amazonaws.com;
+    server_name localhost;
     #server_name localhost;
     root /var/www/public;
     index index.php index.html index.htm;
@@ -64,6 +64,5 @@
   }
 
   ```
+Với setting như trên ta sẽ deploy laravel vào thư mục ``/var/www``. Việc này sẽ do jenkins đảm nhận
 
-## Tạo jon trong jenkins và setting với Github
-* Tạo job
